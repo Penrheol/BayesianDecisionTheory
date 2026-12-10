@@ -1,0 +1,103 @@
+CAL zero-signal floor for P(>=Red): 0.0789
+
+== Ratnapura (target 72 h ending 27 Nov)
+   init     V(t)  p*dyn   CAL P(Red)  members>=150  static dyn | gated: static dyn
+   12 Nov   0.41  0.064      0.383             2       Y   Y |             Y   Y
+   13 Nov   0.42  0.064      0.358             1       Y   Y |             Y   Y
+   14 Nov   0.49  0.060      0.289             0       Y   Y |             .   .
+   15 Nov   0.50  0.060      0.383             4       Y   Y |             Y   Y
+   16 Nov   0.73  0.050      0.373             1       Y   Y |             Y   Y
+   17 Nov   1.00  0.050      0.373             2       Y   Y |             Y   Y
+   18 Nov   1.06  0.050      0.438             6       Y   Y |             Y   Y
+   19 Nov   0.91  0.050      0.438             4       Y   Y |             Y   Y
+   20 Nov   0.80  0.050      0.653             2       Y   Y |             Y   Y
+   21 Nov   0.97  0.050      0.438             1       Y   Y |             Y   Y
+   22 Nov   0.88  0.050      0.653             8       Y   Y |             Y   Y
+   23 Nov   1.01  0.050      0.760            15       Y   Y |             Y   Y
+   24 Nov   1.01  0.050      0.875            22       Y   Y |             Y   Y
+   25 Nov   0.94  0.050      1.000            37       Y   Y |             Y   Y
+   26 Nov   1.18  0.050      1.000            46       Y   Y |             Y   Y
+   sustained crossing: static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-15, gated dynamic 2025-11-15
+   first crossing:     static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+
+== Kegalle (target 72 h ending 27 Nov)
+   init     V(t)  p*dyn   CAL P(Red)  members>=150  static dyn | gated: static dyn
+   12 Nov   0.69  0.052      0.653             4       Y   Y |             Y   Y
+   13 Nov   0.67  0.052      0.438             2       Y   Y |             Y   Y
+   14 Nov   0.70  0.051      0.438             2       Y   Y |             Y   Y
+   15 Nov   0.65  0.053      0.653             6       Y   Y |             Y   Y
+   16 Nov   0.63  0.054      0.595             3       Y   Y |             Y   Y
+   17 Nov   1.00  0.050      0.653             7       Y   Y |             Y   Y
+   18 Nov   2.13  0.050      0.727             8       Y   Y |             Y   Y
+   19 Nov   1.83  0.050      0.727             5       Y   Y |             Y   Y
+   20 Nov   1.58  0.050      0.727             4       Y   Y |             Y   Y
+   21 Nov   1.63  0.050      0.556             1       Y   Y |             Y   Y
+   22 Nov   1.78  0.050      0.653             7       Y   Y |             Y   Y
+   23 Nov   2.59  0.050      0.785            18       Y   Y |             Y   Y
+   24 Nov   2.49  0.050      0.810            16       Y   Y |             Y   Y
+   25 Nov   2.30  0.050      1.000            29       Y   Y |             Y   Y
+   26 Nov   2.84  0.050      0.875            26       Y   Y |             Y   Y
+   sustained crossing: static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+   first crossing:     static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+
+== Kandy (target 72 h ending 27 Nov)
+   init     V(t)  p*dyn   CAL P(Red)  members>=150  static dyn | gated: static dyn
+   12 Nov   0.57  0.056      0.438             3       Y   Y |             Y   Y
+   13 Nov   0.56  0.057      0.383             1       Y   Y |             Y   Y
+   14 Nov   0.56  0.057      0.383             1       Y   Y |             Y   Y
+   15 Nov   0.60  0.055      0.438             5       Y   Y |             Y   Y
+   16 Nov   0.71  0.051      0.383             1       Y   Y |             Y   Y
+   17 Nov   1.00  0.050      0.383             2       Y   Y |             Y   Y
+   18 Nov   1.42  0.050      0.438             5       Y   Y |             Y   Y
+   19 Nov   1.26  0.050      0.438             4       Y   Y |             Y   Y
+   20 Nov   1.11  0.050      0.653             3       Y   Y |             Y   Y
+   21 Nov   1.10  0.050      0.438             1       Y   Y |             Y   Y
+   22 Nov   1.77  0.050      0.556             6       Y   Y |             Y   Y
+   23 Nov   2.09  0.050      0.785            19       Y   Y |             Y   Y
+   24 Nov   2.32  0.050      0.875            32       Y   Y |             Y   Y
+   25 Nov   2.36  0.050      1.000            51       Y   Y |             Y   Y
+   26 Nov   3.89  0.050      1.000            51       Y   Y |             Y   Y
+   sustained crossing: static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+   first crossing:     static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+
+== Kalutara (target 72 h ending 27 Nov)
+   init     V(t)  p*dyn   CAL P(Red)  members>=150  static dyn | gated: static dyn
+   12 Nov   0.62  0.054      0.653             4       Y   Y |             Y   Y
+   13 Nov   0.71  0.051      0.438             2       Y   Y |             Y   Y
+   14 Nov   0.74  0.050      0.438             2       Y   Y |             Y   Y
+   15 Nov   0.66  0.053      0.653             6       Y   Y |             Y   Y
+   16 Nov   0.74  0.050      0.653             5       Y   Y |             Y   Y
+   17 Nov   1.00  0.050      0.653             6       Y   Y |             Y   Y
+   18 Nov   1.35  0.050      0.727             9       Y   Y |             Y   Y
+   19 Nov   1.17  0.050      0.727             3       Y   Y |             Y   Y
+   20 Nov   1.02  0.050      0.727             3       Y   Y |             Y   Y
+   21 Nov   2.06  0.050      0.438             1       Y   Y |             Y   Y
+   22 Nov   1.89  0.050      0.727            10       Y   Y |             Y   Y
+   23 Nov   2.22  0.050      0.760            13       Y   Y |             Y   Y
+   24 Nov   2.25  0.050      0.810            17       Y   Y |             Y   Y
+   25 Nov   2.15  0.050      0.875            23       Y   Y |             Y   Y
+   26 Nov   2.96  0.050      1.000            33       Y   Y |             Y   Y
+   sustained crossing: static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+   first crossing:     static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+
+== Matale (target 72 h ending 27 Nov)
+   init     V(t)  p*dyn   CAL P(Red)  members>=150  static dyn | gated: static dyn
+   12 Nov   0.52  0.059      0.708             7       Y   Y |             Y   Y
+   13 Nov   0.55  0.057      0.642             1       Y   Y |             Y   Y
+   14 Nov   0.54  0.058      0.438             1       Y   Y |             Y   Y
+   15 Nov   0.55  0.057      0.653             5       Y   Y |             Y   Y
+   16 Nov   0.80  0.050      0.438             1       Y   Y |             Y   Y
+   17 Nov   1.00  0.050      0.383             1       Y   Y |             Y   Y
+   18 Nov   1.16  0.050      0.438             4       Y   Y |             Y   Y
+   19 Nov   1.02  0.050      0.383             2       Y   Y |             Y   Y
+   20 Nov   0.95  0.050      0.438             4       Y   Y |             Y   Y
+   21 Nov   0.97  0.050      0.438             3       Y   Y |             Y   Y
+   22 Nov   1.48  0.050      0.708             7       Y   Y |             Y   Y
+   23 Nov   1.64  0.050      0.810            19       Y   Y |             Y   Y
+   24 Nov   1.97  0.050      1.000            35       Y   Y |             Y   Y
+   25 Nov   2.28  0.050      1.000            48       Y   Y |             Y   Y
+   26 Nov   3.75  0.050      1.000            51       Y   Y |             Y   Y
+   sustained crossing: static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+   first crossing:     static 2025-11-12, dynamic 2025-11-12, gated static 2025-11-12, gated dynamic 2025-11-12
+
+Whole November, 19 districts, all targets and leads: 6498 forecasts; ungated dynamic Tier 3 fires in 5825 (89.6%); of these 3502 (60.1%) have no member >= 150 mm.

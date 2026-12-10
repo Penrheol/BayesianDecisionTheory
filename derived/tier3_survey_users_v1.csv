@@ -1,0 +1,9 @@
+user,C_over_L,note,ditwah_month_share_acting,ditwah_month_hit_rate,ditwah_month_false_alarm_rate,ditwah_month_FAR,ditwah_month_V_CAL,pooled_V_CAL,pooled_V_rawENS_at_own_pstar,pooled_V_rawENS_best_threshold,nov27_red_districts,nov27_crossed,nov27_lead_min,nov27_lead_median,nov27_lead_max
+Transport CEO,0.04,,1.0,1.0,1.0,0.72,0.0,-0.0,-2.48,-0.0,14,14,15,15,15
+Agriculture MD,0.082,,0.5,0.83,0.37,0.53,-0.08,-0.06,-0.77,0.0,14,14,14,15,15
+Agriculture CEO (a),0.1,upper bound,0.5,0.83,0.37,0.53,0.06,0.17,-0.45,-0.0,14,14,14,15,15
+Logistics manager,0.1,upper bound,0.5,0.83,0.37,0.53,0.06,0.17,-0.45,-0.0,14,14,14,15,15
+Agriculture CEO (b),0.122,,0.5,0.83,0.37,0.53,0.18,0.29,-0.18,0.17,14,14,14,15,15
+Construction H&S/PM,0.2,upper bound,0.42,0.76,0.29,0.5,0.34,0.36,0.13,0.33,14,14,12,15,15
+"Agriculture revenue-share, L=100%",0.4,,0.17,0.38,0.09,0.38,0.23,0.16,0.1,0.18,14,14,5,8,15
+"Agriculture revenue-share, L=60%",0.667,,0.09,0.22,0.04,0.31,0.02,0.07,0.08,0.09,14,14,4,4,5

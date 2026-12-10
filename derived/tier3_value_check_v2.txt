@@ -1,0 +1,32 @@
+6498 forecasts; base rate of >= 150 mm: 0.278
+
+######## beta = 1.0
+   lead 1-3   | static: acts   505, V_state  0.268, V_const  0.558 | dynamic: acts  1306, V_state  0.219, V_const  0.221
+   lead 4-7   | static: acts   994, V_state -0.025, V_const  0.260 | dynamic: acts  1579, V_state  0.189, V_const  0.198
+   lead 8-15  | static: acts  1723, V_state -0.639, V_const -0.238 | dynamic: acts  2405, V_state -0.178, V_const -0.111
+   lead all   | static: acts  3222, V_state -0.211, V_const  0.125 | dynamic: acts  5290, V_state  0.039, V_const  0.071
+
+######## beta = 1.25
+   lead 1-3   | static: acts   505, V_state  0.196, V_const  0.558 | dynamic: acts  1387, V_state  0.153, V_const  0.155
+   lead 4-7   | static: acts   994, V_state -0.096, V_const  0.260 | dynamic: acts  1679, V_state  0.117, V_const  0.129
+   lead 8-15  | static: acts  1723, V_state -0.739, V_const -0.238 | dynamic: acts  2569, V_state -0.187, V_const -0.126
+   lead all   | static: acts  3222, V_state -0.295, V_const  0.125 | dynamic: acts  5635, V_state -0.004, V_const  0.027
+
+######## beta = 1.5
+   lead 1-3   | static: acts   505, V_state  0.123, V_const  0.558 | dynamic: acts  1438, V_state  0.111, V_const  0.114
+   lead 4-7   | static: acts   994, V_state -0.167, V_const  0.260 | dynamic: acts  1740, V_state  0.098, V_const  0.106
+   lead 8-15  | static: acts  1723, V_state -0.839, V_const -0.238 | dynamic: acts  2647, V_state -0.150, V_const -0.097
+   lead all   | static: acts  3222, V_state -0.379, V_const  0.125 | dynamic: acts  5825, V_state -0.005, V_const  0.021
+
+######## beta = 1.75
+   lead 1-3   | static: acts   505, V_state  0.051, V_const  0.558 | dynamic: acts  1495, V_state  0.064, V_const  0.067
+   lead 4-7   | static: acts   994, V_state -0.238, V_const  0.260 | dynamic: acts  1800, V_state  0.072, V_const  0.077
+   lead 8-15  | static: acts  1723, V_state -0.940, V_const -0.238 | dynamic: acts  2732, V_state -0.153, V_const -0.104
+   lead all   | static: acts  3222, V_state -0.463, V_const  0.125 | dynamic: acts  6027, V_state -0.027, V_const -0.003
+
+######## beta = 2.0
+   lead 1-3   | static: acts   505, V_state -0.022, V_const  0.558 | dynamic: acts  1528, V_state  0.046, V_const  0.048
+   lead 4-7   | static: acts   994, V_state -0.310, V_const  0.260 | dynamic: acts  1846, V_state  0.047, V_const  0.051
+   lead 8-15  | static: acts  1723, V_state -1.040, V_const -0.238 | dynamic: acts  2802, V_state -0.136, V_const -0.094
+   lead all   | static: acts  3222, V_state -0.547, V_const  0.125 | dynamic: acts  6176, V_state -0.032, V_const -0.012
+

@@ -1,0 +1,52 @@
+33934 records (per category), events: ditwah, mandous, burevi, gaja
+
+Brier score decomposition (BS = REL - RES + UNC; probabilities binned in tenths)
+cat   set       kind       BS     REL     RES     UNC   resid
+Amber pooled    raw    0.2094  0.0516  0.0319  0.1948 -0.0050
+Amber pooled    cal    0.1467  0.0007  0.0474  0.1948 -0.0014
+Amber ditwah    raw    0.3310  0.1167  0.0246  0.2447 -0.0058
+Amber ditwah    cal    0.2137  0.0191  0.0500  0.2447 -0.0001
+Amber mandous   raw    0.1712  0.0335  0.0241  0.1656 -0.0038
+Amber mandous   cal    0.1298  0.0021  0.0374  0.1656 -0.0005
+Amber burevi    raw    0.1631  0.0318  0.0242  0.1595 -0.0039
+Amber burevi    cal    0.1194  0.0024  0.0407  0.1595 -0.0017
+Amber gaja      raw    0.2086  0.0603  0.0449  0.1985 -0.0053
+Amber gaja      cal    0.1437  0.0069  0.0614  0.1985 -0.0002
+Red   pooled    raw    0.1383  0.0203  0.0147  0.1352 -0.0025
+Red   pooled    cal    0.1102  0.0005  0.0254  0.1352 -0.0001
+Red   ditwah    raw    0.2264  0.0515  0.0208  0.2008 -0.0050
+Red   ditwah    cal    0.1619  0.0103  0.0486  0.2008 -0.0005
+Red   mandous   raw    0.1094  0.0121  0.0080  0.1060 -0.0007
+Red   mandous   cal    0.0969  0.0032  0.0123  0.1060  0.0000
+Red   burevi    raw    0.1034  0.0119  0.0101  0.1031 -0.0015
+Red   burevi    cal    0.0831  0.0014  0.0212  0.1031 -0.0002
+Red   gaja      raw    0.1404  0.0228  0.0173  0.1373 -0.0024
+Red   gaja      cal    0.1143  0.0039  0.0264  0.1373 -0.0004
+
+Relative economic value V(alpha), pooled (act when p >= alpha); raw envelope = best raw threshold
+  Amber: CAL peak V=0.420 at C/L=0.27; raw peak V=0.154; raw envelope peak=0.431
+     at C/L=0.50: CAL 0.246, raw 0.111, raw envelope 0.241
+     at C/L=0.30: CAL 0.392, raw 0.143, raw envelope 0.396
+     C/L values where CAL beats the raw envelope: (np.float64(0.11), np.float64(0.64)) (35 of 89)
+  Red: CAL peak V=0.413 at C/L=0.16; raw peak V=0.134; raw envelope peak=0.364
+     at C/L=0.10: CAL 0.166, raw -0.450, raw envelope -0.000
+     C/L values where CAL beats the raw envelope: (np.float64(0.09), np.float64(0.38)) (25 of 89)
+
+Event-level bootstrap (2000 resamples of the 4 events, with replacement); 5-95% intervals
+  Amber BS raw            0.2094  [ 0.1741,  0.2611]
+  Amber BS cal            0.1467  [ 0.1272,  0.1738]
+  Amber BSS cal vs raw    0.2995  [ 0.2612,  0.3342]
+  Amber V cal @0.5        0.2462  [ 0.2025,  0.2883]
+  Amber V cal @0.3        0.3921  [ 0.3137,  0.4244]
+     held-out ditwah  : BS raw 0.3310, BS cal 0.2137, n=6498, base rate 0.428
+     held-out mandous : BS raw 0.1712, BS cal 0.1298, n=9272, base rate 0.210
+     held-out burevi  : BS raw 0.1631, BS cal 0.1194, n=9272, base rate 0.199
+     held-out gaja    : BS raw 0.2086, BS cal 0.1437, n=8892, base rate 0.273
+  Red   BS raw            0.1383  [ 0.1079,  0.1867]
+  Red   BS cal            0.1102  [ 0.0907,  0.1365]
+  Red   BSS cal vs raw    0.2034  [ 0.1538,  0.2529]
+  Red   V cal @0.1        0.1664  [ 0.0394,  0.2729]
+     held-out ditwah  : BS raw 0.2264, BS cal 0.1619, n=6498, base rate 0.278
+     held-out mandous : BS raw 0.1094, BS cal 0.0969, n=9272, base rate 0.121
+     held-out burevi  : BS raw 0.1034, BS cal 0.0831, n=9272, base rate 0.117
+     held-out gaja    : BS raw 0.1404, BS cal 0.1143, n=8892, base rate 0.164
