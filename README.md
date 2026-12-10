@@ -1,9 +1,9 @@
 # Code and derived data for RSPA-2026-0776 (revised, December 2026)
 
-Rogers et al., *Bayesian Decision Theory for Early Warning* (Proceedings of the Royal Society A, revision of RSPA-2026-0776).
+Rogers DP, Jayawardena S, Wijemannage A, Fernando T, Fleming G, Grimes D, Hemachandra T, Seed A. *Bayesian Decision Theory for Multi-Sector Early Warning Systems: A Reanalysis of Tropical Cyclone Ditwah.* Proceedings of the Royal Society A (manuscript RSPA-2026-0776, revised December 2026; doi:10.1098/rspa.2026.0776).
 
 Repository: https://github.com/Penrheol/bayesiandecisiontheory
-Archived version: Zenodo DOI **[ZENODO DOI — TO BE ADDED AFTER RELEASE]**
+Archived version: Zenodo, https://doi.org/10.5281/zenodo.25052053 (version 3 of the record https://doi.org/10.5281/zenodo.21642187, which also holds the preprint)
 
 This package supersedes `ditwah_v103_zenodo_data_package.zip` (July 2026), which held only the Table S3 (formerly Table 4) code. It contains every script needed to recompute the tables and figures of the revised paper and its Electronic Supplementary Material (ESM), the small derived outputs those scripts wrote, and the download scripts for the public input data.
 
